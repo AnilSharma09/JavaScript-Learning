@@ -6,8 +6,8 @@ JavaScript zero se advanced tak. Har folder mein runnable `.js` files hain jisme
 Node.js 20+ chahiye.
 ```bash
 node -v
-node 01-basics/variables-types.js   # koi bhi file chalao
-node run-all.js                     # saari example files ek saath
+node 01-basics/variables-types.js   
+node run-all.js                     
 ```
 Browser wale folders (`09-dom`, `10-projects`) ko VS Code ke **Live Server** se kholo.
 
