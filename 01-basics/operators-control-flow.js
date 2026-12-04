@@ -52,3 +52,4 @@ for (let i = 0; i < 10; i++) {
 // EXERCISE:
 // 1. FizzBuzz (1 se 100): 3 ka multiple -> Fizz, 5 ka -> Buzz, dono -> FizzBuzz
 // 2. Number prime hai ya nahi, function likho
+// 3. factorial number , function likho
